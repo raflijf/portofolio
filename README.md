@@ -7,6 +7,7 @@
 - react-simple-typewrite
 - gsap 
 - React bits (copy paste potongan code)
+- AOS (cdn)
 
 ## Instalasi
 - 
