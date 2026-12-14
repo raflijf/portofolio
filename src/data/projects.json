@@ -1,0 +1,111 @@
+[
+    {
+        "id": 0,
+        "title": "Recipedia",
+        "img": "project/recipedia.png",
+        "description": "Recipedia merupakan aplikasi berbagi resep yang menyediakan berbagai pilihan resep masakan. Project ini awalnya dikembangkan menggunakan React, kemudian beralih ke Next.js untuk memanfaatkan fitur Server-Side Rendering (SSR) serta meningkatkan fleksibilitas dalam proses rendering komponen. Backend dibangun menggunakan Django REST Framework sebagai penyedia API. Pengembangan project ini saat ini dijeda sementara karena harus menyesuaikan dengan padatnya aktivitas perkuliahan.",
+        "path": "",
+        "status": "Paused",
+        "stacks": [
+            {
+                "tech": "Python",
+                "reason": "Digunakan sebagai bahasa pemrograman utama untuk pengembangan backend dengan Django."
+            },
+            {
+                "tech": "Django REST Framework",
+                "reason": "Digunakan untuk membangun REST API yang menangani komunikasi antara frontend dan backend."
+            },
+            {
+                "tech": "Next.js",
+                "reason": "Dipilih untuk memanfaatkan Server-Side Rendering (SSR) serta memberikan fleksibilitas dalam strategi rendering komponen."
+            },
+            {
+                "tech": "Tailwind CSS",
+                "reason": "Digunakan sebagai framework CSS untuk membangun dan mengatur tampilan antarmuka aplikasi."
+            }
+        ],
+        "github": "",
+        "year": "2025 - 2026",
+        "features": [
+            "Autentikasi pengguna dengan verifikasi email",
+            "Manajemen resep (Create, Read, Update, Delete)",
+            "Global AI Chat",
+            "Context-aware AI Chat"
+        ],
+        "demo": "",
+        "messages" :"project versi ini belum di push ke github, digithub hanya versi react "
+    },
+    {
+        "id": 1,
+        "title": "Literacy",
+        "img": "project/literacy.png",
+        "description": "Literacy merupakan aplikasi web untuk mempublikasikan dan membaca artikel atau blog yang terinspirasi dari Medium.com. Aplikasi ini dikembangkan menggunakan PHP dan Laravel sebagai bagian dari pemenuhan tugas perkuliahan pada mata kuliah Dasar Komputer dan Pemrograman di Teknik Elektro.",
+        "path": "",
+        "status": "Completed",
+        "stacks": [
+            {
+                "tech": "PHP",
+                "reason": "Digunakan sebagai bahasa pemrograman utama dalam pengembangan aplikasi."
+            },
+            {
+                "tech": "Laravel",
+                "reason": "Digunakan sebagai framework full-stack untuk menangani logika backend dan struktur aplikasi."
+            },
+            {
+                "tech": "Livewire",
+                "reason": "Digunakan untuk membangun antarmuka interaktif dengan pendekatan berbasis komponen."
+            },
+            {
+                "tech": "Flux",
+                "reason": "Digunakan sebagai UI component library untuk mempercepat pengembangan antarmuka aplikasi."
+            },
+            {
+                "tech": "MySQL",
+                "reason": "Digunakan sebagai sistem database untuk menyimpan dan mengelola data aplikasi."
+            }
+        ],
+        "github": "https://github.com/raflijf/case3",
+        "year": "2026",
+        "features": [
+            "Autentikasi pengguna, termasuk registrasi, login, serta reset dan perubahan password yang dikembangkan dari awal.",
+            "Manajemen artikel, meliputi pembuatan, pembacaan, pembaruan, dan penghapusan artikel (CRUD).",
+            "Feedback pengguna untuk memberikan tanggapan terhadap aplikasi.",
+            "Daily Quotes dengan sistem penjadwalan untuk menampilkan kutipan harian secara otomatis."
+        ],
+        "demo": "",
+        "messages" :""
+    },
+    {
+        "id": 2,
+        "title": "New Tab Page",
+        "img": "project/newTabPage.png",
+        "description": "New Tab Page merupakan ekstensi browser yang dirancang untuk mempermudah akses dan navigasi ke berbagai website yang sering dikunjungi. Aplikasi ini menyediakan halaman tab baru yang dapat dikustomisasi, sehingga pengguna dapat mengelola shortcut website dan menyesuaikan tampilan sesuai preferensi mereka.",
+        "path": "",
+        "status": "Completed",
+        "stacks": [
+            {
+                "tech": "React",
+                "reason": "Digunakan untuk membangun antarmuka interaktif dan mengelola komponen pada halaman New Tab."
+            },
+            {
+                "tech": "react bits",
+                "reason": "sebagai UI library animasi background"
+            },
+            {
+                "tech": "HeroUI",
+                "reason": "Digunakan sebagai UI component library untuk mempercepat pengembangan antarmuka dan menyediakan komponen yang konsisten."
+            }
+        ],
+        "github": "https://github.com/raflijf/new_tab_ext",
+        "year": "2025",
+        "features": [
+            "Manajemen pinned websites, meliputi penambahan, penghapusan, dan pembaruan shortcut website.",
+            "Kustomisasi background halaman New Tab.",
+            "Export dan download data website yang disimpan dalam format JSON.",
+            "Daily Quotes untuk menampilkan kutipan harian."
+        ],
+        "demo": "",
+        "messages" :""
+    }
+]
+ 
