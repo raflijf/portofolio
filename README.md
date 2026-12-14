@@ -10,4 +10,18 @@
 - AOS (cdn)
 
 ## Instalasi
-- 
+- Clone repo 
+    ```bash
+    git clone https://github.com/raflijf/portofolio.git 
+    ```
+- Masuk ke dir `/portofolio`
+- install dependencies
+    ```bash 
+    npm install
+    ```
+- Run portofolio
+    ```bash 
+    npm run dev
+    ```
+- selesai
+ 
