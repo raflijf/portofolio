@@ -47,8 +47,8 @@ export default function About() {
                 <p className="text-lg  mb-3">saya adalah mahasiswa Teknik Elektro yang memiliki ketertarikan  terhadap perkembangan teknologi, khususnya di bidang pengembangan perangkat lunak (software development). Saya memiliki minat dalam Full Stack Development, mulai dari perancangan antarmuka hingga pengembangan sisi backend. Dalam proses pengembangan, saya terbiasa menggunakan berbagai teknologi seperti JavaScript, React, Python, dan Django untuk membangun aplikasi web yang fungsional, dan responsif.</p>
                 <div>
                     <Accordion hideSeparator  allowsMultipleExpanded={false} className="w-full grid grid-cols-1 lg:grid-cols-2 gap-2">
-                        {faqs.map(faq => (
-                            <Accordion.Item>
+                        {faqs.map((faq, i) => (
+                            <Accordion.Item key={i}>
                                 <Accordion.Heading>
                                     <Accordion.Trigger>
                                         {faq.ques}
@@ -67,7 +67,7 @@ export default function About() {
                 <h2 className="text-2xl font-semibold mb-5 mt-5">Tech Stack</h2>
                 <div className="flex gap-5 flex-wrap ">
                     {techStack.map((tech, i) => (
-                        <img src={tech} data-aos="zoom-in" data-aos-once="true"  data-aos-delay={`${i * 100}`}  alt="framework&bahasa" className="size-20 grayscale-100 hover:grayscale-0 duration-200"/>
+                        <img src={tech} key={i} data-aos="zoom-in" data-aos-once="true"  data-aos-delay={`${i * 100}`}  alt="framework&bahasa" className="size-20 grayscale-100 hover:grayscale-0 duration-200"/>
                     ))}
                 </div>
                 <h2 className="text-2xl font-semibold mb-5 mt-5">Let's Connect</h2>

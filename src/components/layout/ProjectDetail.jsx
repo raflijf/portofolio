@@ -38,9 +38,9 @@ export default function ProjectDetail({isOpen, onOpenChange, data}) {
                                     <div>
                                         <h2 className="text-xl mb-2 font-medium">Tech Stack</h2>
                                         <ul className="space-y-1.5 list-inside list-disc" >
-                                            {data?.stacks?.map(stack => (
+                                            {data?.stacks?.map((stack, i) => (
                                                 <li>
-                                                    <span className="font-medium">{stack.tech}</span> - <span>{stack.reason}</span>
+                                                    <span key={i} className="font-medium">{stack.tech}</span> - <span>{stack.reason}</span>
                                                 </li>
                                             ))}
                                         </ul>
@@ -48,8 +48,8 @@ export default function ProjectDetail({isOpen, onOpenChange, data}) {
                                     <div>
                                         <h2 className="text-xl mb-2 font-medium">Fitur</h2>
                                         <ul className="list-disc list-inside">
-                                            {data?.features?.map(feature => (
-                                                <li>{feature}</li>
+                                            {data?.features?.map((feature, i) => (
+                                                <li key={i}>{feature}</li>
                                             ))}
                                         </ul>
                                     </div>

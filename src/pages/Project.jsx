@@ -22,8 +22,8 @@ export default function Project() {
                 <h1 className="text-3xl md:text-4xl font-bold mb-5">My Project</h1>
                 <div className="flex justify-center">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-10 ">
-                        {Projects?.map(project => (
-                            <ProjectCard handleOpen={handleOpen} data={project}/>
+                        {Projects?.map(( project, i) => (
+                            <ProjectCard key={i} handleOpen={handleOpen} data={project}/>
                         ))}
                     </div>
                 </div>
